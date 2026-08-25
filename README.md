@@ -47,9 +47,7 @@ This repository covers:
 15. RTM, test execution and release reporting
 16. Interview-ready Trade Finance QA questions
 
-## CV alignment
 
-The structure intentionally reflects the experience described in Shubham's CV: 3 years of Manual and Functional Testing in Banking, Trade Finance specialization, LC/BG/Documentary Collections, SWIFT MT700/MT707/MT760, test scenarios/cases, Jira, RTM, System/Integration/Regression/Sanity/UAT, test data, defect management and Agile ceremonies. See the CV-derived profile in `10-interview-prep/cv-alignment.md`.
 
 ## Important terminology
 
